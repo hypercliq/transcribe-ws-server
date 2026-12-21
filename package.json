@@ -16,8 +16,8 @@
   "license": "EUPL-1.2-or-later",
   "description": "WebSocket server for AWS Transcribe Streaming",
   "dependencies": {
-    "@aws-sdk/client-transcribe-streaming": "^3.1163.0",
-    "@aws-sdk/credential-providers": "^3.1163.0",
+    "@aws-sdk/client-transcribe-streaming": "^3.1193.0",
+    "@aws-sdk/credential-providers": "^3.1193.0",
     "joi": "^18.3.2",
     "pino": "^10.4.0",
     "ws": "^8.23.4"
